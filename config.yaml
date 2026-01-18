@@ -1,0 +1,15 @@
+watch_folder: "C:/Users/Administrator/Downloads"
+destination_folder: "C:/Users/Administrator/Downloads/Organized"
+
+mode:
+  recursive: false
+  dry_run: true
+
+folders:
+  Images: [".jpg", ".jpeg", ".png", ".gif", ".webp"]
+  Videos: [".mp4", ".mkv", ".mov"]
+  Audio: [".mp3", ".wav", ".m4a"]
+  Documents: [".pdf", ".docx", ".txt", ".pptx", ".xlsx"]
+  Archives: [".zip", ".rar", ".7z"]
+  Code: [".py", ".js", ".ts", ".java", ".cpp"]
+  Others: ["*"]
